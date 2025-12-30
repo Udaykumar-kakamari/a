@@ -1,0 +1,7 @@
+header {
+    display:flex;
+    justify-content: center;
+}
+#but{
+    background-color: rgb(176, 66, 23);
+}
